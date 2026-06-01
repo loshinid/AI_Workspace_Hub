@@ -1,0 +1,93 @@
+/* ============================================
+   Dashboard & PM Specific Styles
+   ============================================ */
+
+.dashboard-content {
+  padding: 1.5rem;
+}
+
+@media (min-width: 1200px) {
+  .dashboard-content {
+    padding: 2rem;
+  }
+}
+
+.team-card {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.team-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+.team-role {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.team-status {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.team-status.online { background: var(--success); }
+.team-status.away { background: var(--warning); }
+.team-status.offline { background: var(--text-muted); }
+
+.chart-card {
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.chart-card canvas {
+  max-height: 280px;
+}
+
+.recent-activity-card {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.notifications-panel .notification-header {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.quick-action-btn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border-light);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  transition: all var(--transition);
+  cursor: pointer;
+}
+
+.quick-action-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: rgba(79, 70, 229, 0.05);
+}

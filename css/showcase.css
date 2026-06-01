@@ -1,0 +1,70 @@
+/* Project Showcase Gallery */
+.showcase-hero {
+  padding: 2rem 0 1rem;
+}
+
+.showcase-card {
+  overflow: hidden;
+  height: 100%;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.showcase-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-xl);
+}
+
+.showcase-image-wrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.15), rgba(6, 182, 212, 0.12));
+  cursor: zoom-in;
+}
+
+.showcase-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.showcase-card:hover .showcase-image-wrap img {
+  transform: scale(1.08);
+}
+
+.showcase-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-weight: 700;
+  text-align: center;
+  padding: 1rem;
+}
+
+.showcase-placeholder i {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+  opacity: 0.7;
+}
+
+.showcase-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.showcase-modal-img {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+#showcaseModal .modal-content {
+  border: none;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}

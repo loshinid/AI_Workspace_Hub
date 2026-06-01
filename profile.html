@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile | AI Workspace Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="css/components.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="dashboard-wrapper">
+  <aside id="appSidebar" class="app-sidebar">
+    <div class="sidebar-brand"><span class="brand-icon"><i class="fas fa-brain"></i></span><span class="fw-bold">AI Workspace</span></div>
+    <ul class="sidebar-nav">
+      <li><a class="nav-link" href="dashboard.html"><i class="fas fa-columns"></i> Dashboard</a></li>
+      <li><a class="nav-link active" href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+      <li><a class="nav-link" href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a class="nav-link" href="project-showcase.html"><i class="fas fa-images"></i> Project Showcase</a></li>
+    </ul>
+  </aside>
+  <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+  <header class="dashboard-topbar">
+    <button type="button" class="btn btn-link d-lg-none me-2" data-sidebar-toggle><i class="fas fa-bars fa-lg"></i></button>
+    <span class="fw-bold">Profile</span>
+    <div class="ms-auto"><button type="button" class="theme-toggle" data-theme-toggle><i class="fas fa-moon"></i></button></div>
+  </header>
+
+  <div class="dashboard-main">
+    <header class="profile-header text-center text-white">
+      <div class="container">
+        <h1 class="h4 mb-0 opacity-75">Member since 2024</h1>
+      </div>
+    </header>
+
+    <div class="container" style="margin-top: -60px; position: relative; z-index: 2;">
+      <div class="text-center mb-4">
+        <!-- Profile photo upload -->
+        <div class="profile-photo-card mx-auto">
+          <div id="profilePhotoDrop" class="profile-photo-wrapper">
+            <div id="profileAvatar" class="profile-avatar mx-auto" role="img" aria-label="Profile photo">JM</div>
+            <div class="profile-photo-overlay" aria-hidden="true">
+              <i class="fas fa-camera"></i>
+            </div>
+          </div>
+          <input type="file" id="profilePhotoInput" class="visually-hidden" accept="image/png,image/jpeg,image/jpg,image/webp">
+          <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
+            <button type="button" class="btn btn-gradient btn-sm" id="profileUploadBtn"><i class="fas fa-upload me-1"></i> Upload Photo</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm" id="profileRemovePhoto"><i class="fas fa-trash-alt me-1"></i> Remove</button>
+          </div>
+          <p class="text-secondary small mt-2 mb-0">PNG, JPG, JPEG, WEBP · Max 5 MB · Drag &amp; drop supported</p>
+          <div id="profilePhotoError" class="alert alert-danger py-2 small mt-2 d-none" role="alert"></div>
+        </div>
+        <h2 class="h3 fw-bold mt-3 mb-1">Jordan Mitchell</h2>
+        <p class="text-primary fw-semibold mb-2">Senior AI Product Engineer</p>
+        <p class="text-secondary col-lg-8 mx-auto">Building intelligent workflows at the intersection of ML, UX, and SaaS. Passionate about responsible AI and developer productivity tools.</p>
+        <div class="d-flex justify-content-center gap-2 mt-3">
+          <a href="#" class="btn btn-gradient btn-sm"><i class="fas fa-envelope me-1"></i> Message</a>
+          <a href="resume-builder.html" class="btn btn-outline-gradient btn-sm">Edit Resume</a>
+        </div>
+      </div>
+
+      <div class="row g-4 pb-5">
+        <!-- Skills -->
+        <div class="col-lg-6">
+          <div class="modern-card p-4 h-100">
+            <h2 class="h5 fw-bold mb-4"><i class="fas fa-code text-primary me-2"></i>Skills</h2>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between"><span>Machine Learning</span><span class="text-secondary">92%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width:92%" data-skill="92"></div></div>
+            </div>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between"><span>Product Strategy</span><span class="text-secondary">88%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width:88%"></div></div>
+            </div>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between"><span>Python / TypeScript</span><span class="text-secondary">95%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width:95%"></div></div>
+            </div>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between"><span>UX Design</span><span class="text-secondary">78%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width:78%"></div></div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between"><span>Team Leadership</span><span class="text-secondary">85%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width:85%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Settings -->
+        <div class="col-lg-6">
+          <div class="modern-card p-4 h-100">
+            <h2 class="h5 fw-bold mb-4"><i class="fas fa-cog text-primary me-2"></i>Settings</h2>
+            <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+              <div>
+                <strong>Dark Mode</strong>
+                <p class="small text-secondary mb-0">Use dark theme across the workspace</p>
+              </div>
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="settingsDarkMode" role="switch" aria-label="Enable dark mode">
+              </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+              <div>
+                <strong>Email Notifications</strong>
+                <p class="small text-secondary mb-0">Task assignments and mentions</p>
+              </div>
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" checked aria-label="Email notifications">
+              </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+              <div>
+                <strong>Push Notifications</strong>
+                <p class="small text-secondary mb-0">Browser alerts for urgent updates</p>
+              </div>
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" aria-label="Push notifications">
+              </div>
+            </div>
+            <div class="py-3">
+              <strong>Security</strong>
+              <p class="small text-secondary mb-2">Manage password and two-factor authentication</p>
+              <button type="button" class="btn btn-outline-gradient btn-sm me-2">Change Password</button>
+              <button type="button" class="btn btn-outline-secondary btn-sm">Enable 2FA</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="col-12">
+          <h2 class="h5 fw-bold mb-3">Certifications</h2>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="modern-card p-3 d-flex gap-3 align-items-center">
+                <div class="kpi-icon primary flex-shrink-0" style="width:48px;height:48px;"><i class="fas fa-certificate"></i></div>
+                <div>
+                  <strong class="d-block">AWS ML Specialty</strong>
+                  <small class="text-secondary">Issued 2025 · Valid until 2028</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="modern-card p-3 d-flex gap-3 align-items-center">
+                <div class="kpi-icon accent flex-shrink-0" style="width:48px;height:48px;"><i class="fas fa-award"></i></div>
+                <div>
+                  <strong class="d-block">Google Professional ML</strong>
+                  <small class="text-secondary">Issued 2024</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="modern-card p-3 d-flex gap-3 align-items-center">
+                <div class="kpi-icon success flex-shrink-0" style="width:48px;height:48px;"><i class="fas fa-shield-alt"></i></div>
+                <div>
+                  <strong class="d-block">Responsible AI Practitioner</strong>
+                  <small class="text-secondary">Issued 2026</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="col-12">
+          <h2 class="h5 fw-bold mb-3">Projects Showcase</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <article class="modern-card overflow-hidden h-100">
+                <div class="product-image" style="height:140px;"><i class="fas fa-robot"></i></div>
+                <div class="p-3">
+                  <h3 class="h6 fw-bold">RAG Knowledge Assistant</h3>
+                  <p class="small text-secondary">Enterprise chatbot with document ingestion and citation tracking for legal teams.</p>
+                  <span class="badge bg-light text-secondary">LLM · Python</span>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="modern-card overflow-hidden h-100">
+                <div class="product-image" style="height:140px;background:linear-gradient(135deg,rgba(6,182,212,0.3),rgba(79,70,229,0.3));"><i class="fas fa-chart-line"></i></div>
+                <div class="p-3">
+                  <h3 class="h6 fw-bold">Analytics Copilot</h3>
+                  <p class="small text-secondary">Natural language queries over warehouse data with Chart.js visualizations.</p>
+                  <span class="badge bg-light text-secondary">Analytics · React</span>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="modern-card overflow-hidden h-100">
+                <div class="product-image" style="height:140px;background:linear-gradient(135deg,rgba(16,185,129,0.3),rgba(6,182,212,0.3));"><i class="fas fa-mobile-alt"></i></div>
+                <div class="p-3">
+                  <h3 class="h6 fw-bold">Mobile Focus App</h3>
+                  <p class="small text-secondary">AI-powered focus sessions with distraction blocking and weekly insights.</p>
+                  <span class="badge bg-light text-secondary">Mobile · Flutter</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="globalToast" class="toast modern-card" role="alert"><div class="toast-body d-flex align-items-center"><i class="fas fa-check-circle text-success me-2 toast-icon"></i><span></span></div></div>
+  </div>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const theme = localStorage.getItem('awh-theme') || 'light';
+      document.getElementById('settingsDarkMode').checked = theme === 'dark';
+    });
+  </script>
+</body>
+</html>

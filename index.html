@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI Workspace Hub - All-in-one AI productivity platform for tools, projects, analytics, events, and more.">
+  <title>AI Workspace Hub | All-in-One AI Productivity Platform</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="css/components.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a href="#main-content" class="visually-hidden-focusable sr-only-focusable">Skip to main content</a>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-landing fixed-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-custom" href="index.html">
+        <span class="brand-logo"><i class="fas fa-brain" aria-hidden="true"></i></span>
+        AI Workspace Hub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#testimonials">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#contact">Contact</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-link-custom dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Apps</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="ai-tools.html"><i class="fas fa-robot me-2"></i>AI Tools</a></li>
+              <li><a class="dropdown-item" href="dashboard.html"><i class="fas fa-columns me-2"></i>Dashboard</a></li>
+              <li><a class="dropdown-item" href="analytics.html"><i class="fas fa-chart-line me-2"></i>Analytics</a></li>
+              <li><a class="dropdown-item" href="events.html"><i class="fas fa-calendar-alt me-2"></i>Events</a></li>
+              <li><a class="dropdown-item" href="store.html"><i class="fas fa-store me-2"></i>Marketplace</a></li>
+              <li><a class="dropdown-item" href="resume-builder.html"><i class="fas fa-file-alt me-2"></i>Resume Builder</a></li>
+              <li><a class="dropdown-item" href="project-showcase.html"><i class="fas fa-images me-2"></i>Project Showcase</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a href="dashboard.html" class="btn btn-gradient btn-sm">Get Started</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="hero-badge animate-fade-in-up"><i class="fas fa-sparkles"></i> Built for 2026 productivity teams</span>
+            <h1 id="hero-heading" class="hero-title animate-fade-in-up animate-delay-1">
+              Your <span class="text-gradient">AI-powered</span> workspace in one hub
+            </h1>
+            <p class="hero-subtitle animate-fade-in-up animate-delay-2">
+              Unify AI tools, project management, analytics, events, marketplace, and resume building. Ship faster with a modern SaaS experience designed for innovators.
+            </p>
+            <div class="d-flex flex-wrap gap-3 animate-fade-in-up animate-delay-3">
+              <a href="dashboard.html" class="btn btn-gradient btn-lg">Start Free Trial</a>
+              <a href="ai-tools.html" class="btn btn-outline-gradient btn-lg">Explore AI Tools</a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat"><strong>50K+</strong><span>Active users</span></div>
+              <div class="hero-stat"><strong>200+</strong><span>AI integrations</span></div>
+              <div class="hero-stat"><strong>99.9%</strong><span>Uptime SLA</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6 hero-illustration">
+            <div class="illustration-card" data-animate>
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <span class="fw-bold">Workspace Overview</span>
+                <span class="badge bg-success">Live</span>
+              </div>
+              <div class="row g-3 mb-3">
+                <div class="col-6">
+                  <div class="modern-card p-3">
+                    <small class="text-secondary">Projects</small>
+                    <div class="fs-4 fw-bold text-primary">24</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="modern-card p-3">
+                    <small class="text-secondary">AI Tasks</small>
+                    <div class="fs-4 fw-bold" style="color: var(--accent);">156</div>
+                  </div>
+                </div>
+              </div>
+              <div class="modern-card p-3">
+                <div class="d-flex justify-content-between mb-2">
+                  <small class="text-secondary">Weekly productivity</small>
+                  <small class="text-success fw-semibold">+18%</small>
+                </div>
+                <div class="progress" style="height: 8px;">
+                  <div class="progress-bar" style="width: 78%; background: var(--gradient-primary);"></div>
+                </div>
+              </div>
+              <div class="mt-3 d-flex gap-2 flex-wrap">
+                <span class="badge rounded-pill" style="background: rgba(79,70,229,0.15); color: var(--primary);">GPT Assist</span>
+                <span class="badge rounded-pill" style="background: rgba(6,182,212,0.15); color: var(--accent);">Analytics</span>
+                <span class="badge rounded-pill" style="background: rgba(16,185,129,0.15); color: var(--success);">Kanban</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features-section" aria-labelledby="features-heading">
+      <div class="container">
+        <header class="section-header" data-animate>
+          <span class="section-label">Platform Features</span>
+          <h2 id="features-heading" class="section-title">Everything your team needs to build with AI</h2>
+          <p class="text-secondary">From discovery to delivery—manage tools, projects, data, events, and career assets in one cohesive workspace.</p>
+        </header>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-animate>
+            <article class="modern-card feature-card glass-card">
+              <div class="feature-icon purple"><i class="fas fa-robot"></i></div>
+              <h3>AI Tools Directory</h3>
+              <p class="text-secondary mb-3">Discover and favorite 200+ curated AI apps across writing, coding, design, and more.</p>
+              <a href="ai-tools.html" class="text-primary fw-semibold text-decoration-none">Browse tools <i class="fas fa-arrow-right ms-1"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <article class="modern-card feature-card glass-card">
+              <div class="feature-icon cyan"><i class="fas fa-tasks"></i></div>
+              <h3>Project Management</h3>
+              <p class="text-secondary mb-3">Kanban boards, team collaboration, and real-time activity feeds for agile teams.</p>
+              <a href="dashboard.html" class="text-primary fw-semibold text-decoration-none">Open dashboard <i class="fas fa-arrow-right ms-1"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <article class="modern-card feature-card glass-card">
+              <div class="feature-icon green"><i class="fas fa-chart-pie"></i></div>
+              <h3>Analytics</h3>
+              <p class="text-secondary mb-3">Revenue, conversion, and growth metrics with Chart.js visualizations and AI insights.</p>
+              <a href="analytics.html" class="text-primary fw-semibold text-decoration-none">View analytics <i class="fas fa-arrow-right ms-1"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <article class="modern-card feature-card glass-card">
+              <div class="feature-icon orange"><i class="fas fa-file-alt"></i></div>
+              <h3>Resume Builder</h3>
+              <p class="text-secondary mb-3">Multi-step builder with live preview and professional templates for tech roles.</p>
+              <a href="resume-builder.html" class="text-primary fw-semibold text-decoration-none">Build resume <i class="fas fa-arrow-right ms-1"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <article class="modern-card feature-card glass-card">
+              <div class="feature-icon purple"><i class="fas fa-calendar-check"></i></div>
+              <h3>Events Portal</h3>
+              <p class="text-secondary mb-3">Host and discover AI summits, workshops, and networking events with registration flows.</p>
+              <a href="events.html" class="text-primary fw-semibold text-decoration-none">See events <i class="fas fa-arrow-right ms-1"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <article class="modern-card feature-card glass-card">
+              <div class="feature-icon cyan"><i class="fas fa-shopping-bag"></i></div>
+              <h3>Marketplace</h3>
+              <p class="text-secondary mb-3">Courses, UI kits, templates, and productivity packs with cart and wishlist support.</p>
+              <a href="store.html" class="text-primary fw-semibold text-decoration-none">Shop now <i class="fas fa-arrow-right ms-1"></i></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing-section" aria-labelledby="pricing-heading">
+      <div class="container">
+        <header class="section-header" data-animate>
+          <span class="section-label">Pricing</span>
+          <h2 id="pricing-heading" class="section-title">Plans that scale with your ambition</h2>
+          <p class="text-secondary">Start free, upgrade when your team grows. No hidden fees.</p>
+        </header>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4" data-animate>
+            <div class="modern-card pricing-card h-100">
+              <h3>Free</h3>
+              <p class="text-secondary">For individuals exploring AI workflows</p>
+              <div class="pricing-price">$0 <span>/ month</span></div>
+              <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> 5 AI tool bookmarks</li>
+                <li><i class="fas fa-check"></i> 2 active projects</li>
+                <li><i class="fas fa-check"></i> Basic analytics</li>
+                <li><i class="fas fa-check"></i> Community support</li>
+              </ul>
+              <a href="dashboard.html" class="btn btn-outline-gradient w-100">Get Started</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <div class="modern-card pricing-card featured h-100">
+              <span class="pricing-badge">Most Popular</span>
+              <h3>Pro</h3>
+              <p class="text-secondary">For professionals and small teams</p>
+              <div class="pricing-price">$29 <span>/ month</span></div>
+              <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> Unlimited AI tools</li>
+                <li><i class="fas fa-check"></i> Unlimited projects</li>
+                <li><i class="fas fa-check"></i> Advanced analytics</li>
+                <li><i class="fas fa-check"></i> Resume builder export</li>
+                <li><i class="fas fa-check"></i> Priority support</li>
+              </ul>
+              <a href="dashboard.html" class="btn btn-gradient w-100">Start Pro Trial</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <div class="modern-card pricing-card h-100">
+              <h3>Enterprise</h3>
+              <p class="text-secondary">For organizations at scale</p>
+              <div class="pricing-price">Custom</div>
+              <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> SSO &amp; SAML</li>
+                <li><i class="fas fa-check"></i> Dedicated success manager</li>
+                <li><i class="fas fa-check"></i> Custom integrations</li>
+                <li><i class="fas fa-check"></i> SLA &amp; audit logs</li>
+                <li><i class="fas fa-check"></i> On-premise options</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline-gradient w-100">Contact Sales</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <header class="section-header" data-animate>
+          <span class="section-label">Testimonials</span>
+          <h2 id="testimonials-heading" class="section-title">Trusted by builders worldwide</h2>
+        </header>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-animate>
+            <blockquote class="modern-card testimonial-card">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p>"AI Workspace Hub replaced four separate subscriptions. Our sprint velocity increased 30% in the first quarter."</p>
+              <footer class="d-flex align-items-center gap-3 mt-3">
+                <div class="testimonial-avatar">SK</div>
+                <div><strong>Sarah Kim</strong><br><small class="text-secondary">VP Engineering, NovaLabs</small></div>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <blockquote class="modern-card testimonial-card">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p>"The AI tools directory alone saved our team dozens of hours researching vendors. Filtering by category is brilliant."</p>
+              <footer class="d-flex align-items-center gap-3 mt-3">
+                <div class="testimonial-avatar">MR</div>
+                <div><strong>Marcus Rivera</strong><br><small class="text-secondary">Product Lead, FlowStack</small></div>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <blockquote class="modern-card testimonial-card">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+              <p>"Analytics dashboards give executives exactly what they need—clean KPIs and exportable tables without BI overhead."</p>
+              <footer class="d-flex align-items-center gap-3 mt-3">
+                <div class="testimonial-avatar">EP</div>
+                <div><strong>Elena Park</strong><br><small class="text-secondary">COO, MetricForge</small></div>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <blockquote class="modern-card testimonial-card">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p>"Resume builder helped me land three interviews in two weeks. Live preview and templates feel premium."</p>
+              <footer class="d-flex align-items-center gap-3 mt-3">
+                <div class="testimonial-avatar">JT</div>
+                <div><strong>James Turner</strong><br><small class="text-secondary">ML Engineer</small></div>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <blockquote class="modern-card testimonial-card">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p>"Event management for our annual AI summit was seamless—registration modals and timelines impressed sponsors."</p>
+              <footer class="d-flex align-items-center gap-3 mt-3">
+                <div class="testimonial-avatar">AL</div>
+                <div><strong>Aisha Lawson</strong><br><small class="text-secondary">Events Director, SynapseConf</small></div>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate>
+            <blockquote class="modern-card testimonial-card">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p>"Marketplace UI kits accelerated our design system rollout. Cart and wishlist UX rivals major e-commerce sites."</p>
+              <footer class="d-flex align-items-center gap-3 mt-3">
+                <div class="testimonial-avatar">DW</div>
+                <div><strong>David Wu</strong><br><small class="text-secondary">Design Systems Lead</small></div>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq-section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <header class="section-header" data-animate>
+              <span class="section-label">FAQ</span>
+              <h2 id="faq-heading" class="section-title">Frequently asked questions</h2>
+            </header>
+            <div class="accordion accordion-custom" id="faqAccordion" data-animate>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">What is AI Workspace Hub?</button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary">AI Workspace Hub is an all-in-one productivity platform combining AI tool discovery, project management, analytics, events, marketplace, and resume building in a single modern interface.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Can I use the platform for free?</button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary">Yes. The Free plan includes core features for individuals. Upgrade to Pro or Enterprise for advanced analytics, unlimited projects, and team collaboration.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Does it support dark mode?</button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary">Absolutely. Toggle dark or light mode from the navbar or your profile settings. Your preference is saved locally for a consistent experience.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">Is my data secure?</button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary">We follow industry best practices including encryption in transit, role-based access on Enterprise plans, and regular security audits. This demo stores preferences locally in your browser.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">Can I integrate third-party AI tools?</button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary">Pro and Enterprise plans support API connections and webhook workflows to link your favorite AI services directly into project boards and analytics.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5" data-animate>
+            <span class="section-label">Contact</span>
+            <h2 id="contact-heading" class="section-title text-start">Let's build your AI workspace</h2>
+            <p class="text-secondary">Questions about Enterprise, partnerships, or demos? Send us a message—we typically respond within one business day.</p>
+            <ul class="list-unstyled text-secondary">
+              <li class="mb-2"><i class="fas fa-envelope text-primary me-2"></i> hello@aiworkspacehub.com</li>
+              <li class="mb-2"><i class="fas fa-map-marker-alt text-primary me-2"></i> San Francisco, CA</li>
+              <li><i class="fas fa-phone text-primary me-2"></i> +1 (415) 555-0198</li>
+            </ul>
+          </div>
+          <div class="col-lg-7" data-animate>
+            <form class="modern-card p-4 contact-form" data-validate="demo" data-success-message="Thank you! We'll be in touch soon.">
+              <div class="mb-3">
+                <label for="contactName" class="form-label">Name</label>
+                <input type="text" class="form-control" id="contactName" name="name" required minlength="2" placeholder="Your full name">
+                <div class="invalid-feedback"></div>
+              </div>
+              <div class="mb-3">
+                <label for="contactEmail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="contactEmail" name="email" required placeholder="you@company.com">
+                <div class="invalid-feedback"></div>
+              </div>
+              <div class="mb-3">
+                <label for="contactMessage" class="form-label">Message</label>
+                <textarea class="form-control" id="contactMessage" name="message" rows="4" required minlength="10" placeholder="Tell us about your team and goals..."></textarea>
+                <div class="invalid-feedback"></div>
+              </div>
+              <button type="submit" class="btn btn-gradient">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand"><i class="fas fa-brain text-primary me-2"></i>AI Workspace Hub</div>
+          <p class="text-secondary">The modern operating system for AI-native teams. Build, measure, and ship with confidence.</p>
+          <div class="social-links mt-3">
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h6 class="fw-bold mb-3">Product</h6>
+          <ul class="footer-links">
+            <li><a href="ai-tools.html">AI Tools</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="analytics.html">Analytics</a></li>
+            <li><a href="resume-builder.html">Resume Builder</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h6 class="fw-bold mb-3">Company</h6>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="project-showcase.html">Project Showcase</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="fw-bold mb-3">Newsletter</h6>
+          <p class="text-secondary small">Weekly AI productivity tips and product updates.</p>
+          <form id="newsletterForm" class="newsletter-form d-flex">
+            <input type="email" class="form-control" placeholder="Your email" required aria-label="Email for newsletter">
+            <button type="submit" class="btn btn-gradient rounded-end">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <hr class="my-4 border-secondary border-opacity-25">
+      <p class="text-center text-secondary small mb-0">&copy; 2026 AI Workspace Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="globalToast" class="toast modern-card" role="alert" aria-live="polite">
+      <div class="toast-body d-flex align-items-center">
+        <i class="fas fa-check-circle text-success me-2 toast-icon"></i>
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
